@@ -1,4 +1,5 @@
 # OriginalTileMap
-This is a simple Map creator created by Aidan Carrier
-Its final intent is to be used as part of a project for a grocery store mapping service, but this is just an early version of it before I finish the full one, created using SFML graphics, and with nice dugeon textures!
 
+An early version of my TileMap project -- a simple map creator built in C++ with SFML graphics, featuring dungeon textures.
+
+Its final intent was to serve a grocery store mapping service; this is the early version, before the full TileMap revamp.
