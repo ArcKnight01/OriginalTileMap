@@ -6,11 +6,11 @@
   <a href="https://visualstudio.microsoft.com/"><img src="https://img.shields.io/badge/IDE-Visual%20Studio-5C2D91" alt="Visual Studio" /></a>
 </p>
 
-This is a simple Map creator created by Aidan Carrier, created using SFML graphics, and with nice dungeon textures.
+An early version of my TileMap project: a simple map creator by Aidan Carrier, built in C++ with SFML graphics and featuring dungeon textures.
 
 **Key Dependencies:** [SFML](https://www.sfml-dev.org/)
 
-Its final intent is to be used as part of a project for a grocery store mapping service, but this is just an early version of it before the full one.
+Its final intent was to serve a grocery store mapping service; this is the early version, before the full TileMap revamp.
 
 ## Build
 
