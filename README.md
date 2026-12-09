@@ -7,11 +7,25 @@
   <a href="https://www.sfml-dev.org/"><img src="https://img.shields.io/badge/library-SFML-8CC445" alt="SFML" /></a>
 </p>
 
-Original version of the sFML tile-map game that loads or builds a 20x20 map of tiles, places a character on it, and includes a tile pathfinding routine.
-
 **Key Dependencies:** [SFML](https://www.sfml-dev.org/)
 
 **Repository:** [github.com/ArcKnight01/OriginalTileMap](https://github.com/ArcKnight01/OriginalTileMap)
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Build](#build)
+- [Usage](#usage)
+- [Dependencies](#dependencies)
+- [File Structure](#file-structure)
+- [Key Files](#key-files)
+- [References](#references)
+- [Authors and Contributors](#authors-and-contributors)
+- [Notes](#notes)
+
+An early version of my TileMap project -- a simple map creator built in C++ with SFML graphics, featuring dungeon textures.
+
+Its final intent was to serve a grocery store mapping service; this is the early version, before the full TileMap revamp.
 
 ## Installation
 
@@ -86,3 +100,7 @@ OriginalTileMap/
 
 - An early version of the TileMap project: a simple map creator by Aidan Carrier, built in C++ with SFML graphics and featuring dungeon textures. Its final intent was a grocery-store mapping service; this is the early version, before the full TileMap revamp.
 - Branch [`arcknight01-folder-copy`](https://github.com/ArcKnight01/OriginalTileMap/tree/arcknight01-folder-copy): same code from the former local copy `ArcKnight01/OriginalTileMap` (`master`), retargeted to toolset `v143`, with a different saved map in `TileMap/TileMap/default.txt`; also lists `TileMap/TileMap/TileMap.h`.
+
+## Notes
+
+- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
