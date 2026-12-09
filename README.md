@@ -21,7 +21,6 @@
 - [Key Files](#key-files)
 - [References](#references)
 - [Authors and Contributors](#authors-and-contributors)
-- [Notes](#notes)
 
 An early version of my TileMap project -- a simple map creator built in C++ with SFML graphics, featuring dungeon textures.
 
@@ -93,14 +92,3 @@ OriginalTileMap/
 ## Authors and Contributors
 
 - [ArcKnight01](https://github.com/ArcKnight01): Repository owner.
-
-## Notes
-
-- Checked-out branch is `OldVersion2.0`.
-
-- An early version of the TileMap project: a simple map creator by Aidan Carrier, built in C++ with SFML graphics and featuring dungeon textures. Its final intent was a grocery-store mapping service; this is the early version, before the full TileMap revamp.
-- Branch [`arcknight01-folder-copy`](https://github.com/ArcKnight01/OriginalTileMap/tree/arcknight01-folder-copy): same code from the former local copy `ArcKnight01/OriginalTileMap` (`master`), retargeted to toolset `v143`, with a different saved map in `TileMap/TileMap/default.txt`; also lists `TileMap/TileMap/TileMap.h`.
-
-## Notes
-
-- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
